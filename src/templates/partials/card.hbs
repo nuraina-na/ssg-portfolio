@@ -1,0 +1,12 @@
+<div class="card {{class}}">
+  {{#if image}}
+  <img src="{{image}}" alt="{{title}}" class="card-image">
+  {{/if}}
+  <h3 class="card-title">{{title}}</h3>
+  {{#if description}}
+  <p class="card-description">{{description}}</p>
+  {{/if}}
+  {{#if link}}
+  <a href="{{link}}" class="card-link">Read More →</a>
+  {{/if}}
+</div>
